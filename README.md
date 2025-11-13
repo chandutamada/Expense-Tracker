@@ -36,6 +36,15 @@ A comprehensive personal expense tracking application built with Flutter, featur
 - **Responsive Design**: Adaptive layouts for different screen sizes
 - **Charts**: Interactive charts using fl_chart library
 
+## Screens
+<img width="422" height="843" alt="image" src="https://github.com/user-attachments/assets/4aea3f9e-3cd3-4e3d-8c7d-3256c4272c1a" />
+<img width="426" height="861" alt="image" src="https://github.com/user-attachments/assets/eec5a60f-72fc-4193-9999-3d882b52c1c8" />
+<img width="428" height="859" alt="image" src="https://github.com/user-attachments/assets/8d19c777-3eaf-42ad-99b8-6cd0acbf598b" />
+<img width="427" height="851" alt="image" src="https://github.com/user-attachments/assets/7fc46fa6-2077-4f30-aade-37ba613e28c1" />
+<img width="426" height="880" alt="image" src="https://github.com/user-attachments/assets/a378502d-b304-4898-a2ea-33bfdf149723" />
+
+
+
 ## Project Structure
 
 ```
